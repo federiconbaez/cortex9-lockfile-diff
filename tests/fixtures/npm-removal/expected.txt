@@ -1,0 +1,5 @@
+0 altas · 2 bajas · 0 subidas · 0 bajadas — 2 directas, 0 transitivas
+
+directas:
+  - lodash 4.17.21
+  - moment 2.30.1

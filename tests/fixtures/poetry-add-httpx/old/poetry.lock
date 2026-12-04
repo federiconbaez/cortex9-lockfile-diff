@@ -1,0 +1,21 @@
+[[package]]
+name = "requests"
+version = "2.32.3"
+description = ""
+optional = false
+python-versions = ">=3.8"
+
+[package.dependencies]
+idna = "*"
+
+[[package]]
+name = "idna"
+version = "3.7"
+description = ""
+optional = false
+python-versions = ">=3.8"
+
+[metadata]
+lock-version = "2.0"
+python-versions = "^3.11"
+content-hash = "0"

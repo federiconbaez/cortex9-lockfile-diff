@@ -1,0 +1,12 @@
+1 altas · 0 bajas · 3 subidas · 0 bajadas — 3 directas, 1 transitivas
+
+directas:
+  + github.com/google/uuid v1.6.0
+  ↑ github.com/spf13/cobra v1.8.0 → v1.8.1 (patch)
+  ↑ golang.org/x/sync v0.6.0 → v0.8.0 (minor)
+
+sin atribución:
+  ↑ github.com/spf13/pflag v1.0.5 → v1.0.6 (patch)
+
+alertas:
+  ! salto incompatible: golang.org/x/sync v0.6.0 → v0.8.0

@@ -1,0 +1,11 @@
+6 altas · 0 bajas · 0 subidas · 0 bajadas — 1 directas, 5 transitivas
+
+directas:
+  + httpx 0.27.0
+
+por httpx@0.27.0:
+  + anyio 4.4.0
+  + certifi 2024.7.4
+  + h11 0.14.0
+  + httpcore 1.0.5
+  + sniffio 1.3.1

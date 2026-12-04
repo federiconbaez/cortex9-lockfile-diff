@@ -1,0 +1,12 @@
+7 altas · 0 bajas · 0 subidas · 0 bajadas — 1 directas, 6 transitivas
+
+directas:
+  + reqwest 0.12.5
+
+por reqwest@0.12.5:
+  + bytes 1.6.0
+  + http 1.1.0
+  + idna 0.5.0
+  + percent-encoding 2.3.1
+  + unicode-normalization 0.1.23
+  + url 2.5.2

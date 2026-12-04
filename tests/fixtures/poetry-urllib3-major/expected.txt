@@ -1,0 +1,16 @@
+0 altas · 0 bajas · 5 subidas · 0 bajadas — 1 directas, 4 transitivas
+
+directas:
+  ↑ requests 2.31.0 → 2.32.3 (minor)
+
+por pytest@8.0.2:
+  ↑ packaging 23.2 → 24.1 (major)
+
+por requests@2.32.3:
+  ↑ certifi 2024.2.2 → 2024.7.4 (minor)
+  ↑ idna 3.6 → 3.7 (minor)
+  ↑ urllib3 1.26.18 → 2.2.2 (major)
+
+alertas:
+  ! salto incompatible: packaging 23.2 → 24.1
+  ! salto incompatible: urllib3 1.26.18 → 2.2.2

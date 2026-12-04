@@ -1,0 +1,16 @@
+6 altas · 0 bajas · 0 subidas · 0 bajadas — 1 directas, 5 transitivas
+
+directas:
+  + sharp 0.33.4
+
+por sharp@0.33.4:
+  + color 4.2.3
+  + color-convert 2.0.1
+  + debug 4.3.5
+  + ms 2.1.2
+  + semver 7.6.2
+
+alertas:
+  ! install script nuevo: sharp@0.33.4
+  ! versiones duplicadas: debug (2.6.9, 4.3.5)
+  ! versiones duplicadas: ms (2.0.0, 2.1.2)

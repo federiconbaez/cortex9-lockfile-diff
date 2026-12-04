@@ -1,0 +1,11 @@
+2 altas · 0 bajas · 0 subidas · 0 bajadas — 1 directas, 1 transitivas
+
+directas:
+  + rand 0.9.0
+
+por rand@0.9.0:
+  + rand_core 0.9.0
+
+alertas:
+  ! versiones duplicadas: rand (0.8.5, 0.9.0)
+  ! versiones duplicadas: rand_core (0.6.4, 0.9.0)

@@ -1,0 +1,78 @@
+[[package]]
+name = "requests"
+version = "2.32.3"
+description = ""
+optional = false
+python-versions = ">=3.8"
+
+[package.dependencies]
+urllib3 = "*"
+idna = "*"
+certifi = "*"
+charset-normalizer = "*"
+
+[[package]]
+name = "urllib3"
+version = "2.2.2"
+description = ""
+optional = false
+python-versions = ">=3.8"
+
+[[package]]
+name = "idna"
+version = "3.7"
+description = ""
+optional = false
+python-versions = ">=3.8"
+
+[[package]]
+name = "certifi"
+version = "2024.7.4"
+description = ""
+optional = false
+python-versions = ">=3.8"
+
+[[package]]
+name = "charset-normalizer"
+version = "3.3.2"
+description = ""
+optional = false
+python-versions = ">=3.8"
+
+[[package]]
+name = "pytest"
+version = "8.0.2"
+description = ""
+optional = false
+python-versions = ">=3.8"
+
+[package.dependencies]
+pluggy = "*"
+iniconfig = "*"
+packaging = "*"
+
+[[package]]
+name = "pluggy"
+version = "1.4.0"
+description = ""
+optional = false
+python-versions = ">=3.8"
+
+[[package]]
+name = "iniconfig"
+version = "2.0.0"
+description = ""
+optional = false
+python-versions = ">=3.8"
+
+[[package]]
+name = "packaging"
+version = "24.1"
+description = ""
+optional = false
+python-versions = ">=3.8"
+
+[metadata]
+lock-version = "2.0"
+python-versions = "^3.11"
+content-hash = "0"

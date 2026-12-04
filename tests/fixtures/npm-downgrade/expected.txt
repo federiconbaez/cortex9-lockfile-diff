@@ -1,0 +1,7 @@
+0 altas · 0 bajas · 0 subidas · 2 bajadas — 1 directas, 1 transitivas
+
+directas:
+  ↓ axios 1.7.2 → 1.6.8 (minor)
+
+por axios@1.6.8:
+  ↓ follow-redirects 1.15.6 → 1.15.4 (patch)
